@@ -32,7 +32,7 @@ The minimum requirements are a system with memory(RAM) of 512MB, Hard Disk Drive
 
 Game Synopsis
 
-There is no story to Goblin Eater. The objective is to survive as long as possible against increasingly difficult waves of goblin enemies.
+There is no story to Goblin Eater. The objective is to survive as long as possible and collect as many meats as possible against increasingly difficult waves of goblin enemies.
 
 Game Concept
 
