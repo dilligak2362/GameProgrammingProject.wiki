@@ -14,8 +14,7 @@
 * CameraFollow - Kylen Dilligard 
 * EnemyHealth - Kylen Dilligard 
 * Gun - Kylen Dilligard 
-* Health - Kylen Dilligard 
-* Helpers - Kylen Dilligard 
+* Health - Kylen Dilligard  
 * Meat - Kylen Dilligard 
 * MeatCounter - Kylen Dilligard 
 * MeatDrop - Kylen Dilligard 
